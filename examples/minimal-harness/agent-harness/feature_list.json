@@ -1,0 +1,21 @@
+{
+  "project": "Example Project",
+  "goal": "Demonstrate a minimal Harness Engineering setup.",
+  "branch": "",
+  "features": [
+    {
+      "id": "F001",
+      "title": "Initialize example feature",
+      "priority": "P0",
+      "status": "todo",
+      "description": "A placeholder feature for demonstrating the feature-harness workflow.",
+      "acceptance": [
+        "The feature has a clear goal.",
+        "The feature has verification steps."
+      ],
+      "verification": [
+        "Replace this with the real project verification command."
+      ]
+    }
+  ]
+}
